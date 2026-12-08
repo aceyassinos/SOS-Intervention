@@ -1,4 +1,13 @@
 package com.example.sosintervention;
 
-public class DetailActivity {
+import android.os.Bundle;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class DetailActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        // Detail activity initialization
+    }
 }
